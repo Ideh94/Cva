@@ -25,6 +25,28 @@ import MAIZE_PLOTS_IMG from "../assets/images/cva_maize_plots_real_hq.jpg";
 import PLANTAIN_FARM_IMG from "../assets/images/cva_plantain_farm_hq.jpg";
 import CROP_BEDS_IMG from "../assets/images/cva_crop_beds_hq.jpg";
 import PINEAPPLE_LOGISTICS_IMG from "../assets/images/cva_pineapple_logistics_hq_1796810334142.jpg";
+import SITE_COMPACTOR_IMG from "../assets/images/cva_site_compactor_hq.jpg";
+import HARVEST_FISH_TABLE_IMG from "../assets/images/cva_harvest_fish_table_hq.jpg";
+import TILAPIA_FINGERLINGS_IMG from "../assets/images/cva_tilapia_fingerlings_hq.jpg";
+import DRIP_MULCH_ROWS_IMG from "../assets/images/cva_drip_mulch_rows_hq.jpg";
+import REPTILE_AQUA_1_IMG from "../assets/images/cva_reptile_aquaculture_1_hq.jpg";
+import REPTILE_AQUA_2_IMG from "../assets/images/cva_reptile_aquaculture_2_hq.jpg";
+import LEAFY_CROP_FIELD_IMG from "../assets/images/cva_leafy_crop_field_hq.jpg";
+import FRESHWATER_PRAWNS_IMG from "../assets/images/cva_freshwater_prawns_hq.jpg";
+import VID_POND_RELEASE_POSTER from "../assets/images/cva_vid_pond_release_poster.jpg";
+import VID_FINGERLING_SORT_POSTER from "../assets/images/cva_vid_fingerling_sorting_poster.jpg";
+import VID_MULCH_CROP_POSTER from "../assets/images/cva_vid_mulch_crop_poster.jpg";
+import VID_PRAWN_HARVEST_POSTER from "../assets/images/cva_vid_prawn_harvest_poster.jpg";
+import POND_RELEASE_VIDEO from "../assets/videos/cva_pond_release_vid.mp4";
+import FINGERLING_SORTING_VIDEO from "../assets/videos/cva_fingerling_sorting_vid.mp4";
+import MULCH_CROP_WALK_VIDEO from "../assets/videos/cva_mulch_crop_walk_vid.mp4";
+import PRAWN_HARVEST_VIDEO from "../assets/videos/cva_prawn_harvest_vid.mp4";
+import ACADEMY_COHORT_DEMO_IMG from "../assets/images/cva_academy_cohort_demo_hq.jpg";
+import ACADEMY_TEAM_COHORT_IMG from "../assets/images/cva_academy_team_cohort_hq.jpg";
+import ACADEMY_WORKSHOP_POSTER from "../assets/images/cva_academy_workshop_poster_hq.jpg";
+import ACADEMY_WORKSHOP_VIDEO from "../assets/videos/cva_academy_workshop_vid.mp4";
+import ACADEMY_SEMINAR_POSTER from "../assets/images/cva_academy_seminar_poster_hq.jpg";
+import ACADEMY_SEMINAR_VIDEO from "../assets/videos/cva_academy_seminar_vid.mp4";
 
 export const COMPANY_INFO = {
   name: "CVA Group",
@@ -137,7 +159,7 @@ export const BUSINESS_DIVISIONS = [
       "Delivering practical capacity-building support, farm operations training, and enterprise management readiness for sector operators.",
     image: capacityAcademyImg,
     alt: "Field capacity-building session on commercial crop management",
-    link: "/services#business-advisory"
+    link: "/academy"
   }
 ];
 
@@ -346,9 +368,126 @@ export const CORE_VALUES = [
 
 export const GALLERY_ITEMS = [
   {
+    id: "video-earthen-pond-tilapia-release",
+    title: "Live Tilapia Stocking & Pond Release",
+    category: "Farm Operations",
+    mediaType: "video",
+    duration: "0:17",
+    image: VID_POND_RELEASE_POSTER,
+    video: POND_RELEASE_VIDEO,
+    alt: "Field clip showing live red tilapia stock being released into an earthen aquaculture pond",
+    caption: "On-site stocking activity demonstrating careful handling and pond acclimatization of live red tilapia into a commercial earthen pond."
+  },
+  {
+    id: "video-fingerling-sorting-grading",
+    title: "Tilapia Fingerling Sorting & Grading",
+    category: "Production Systems",
+    mediaType: "video",
+    duration: "0:15",
+    image: VID_FINGERLING_SORT_POSTER,
+    video: FINGERLING_SORTING_VIDEO,
+    alt: "Field clip of hatchery staff sorting uniform tilapia fingerlings in a perforated basket",
+    caption: "Hatchery team inspecting and grading healthy juvenile tilapia prior to pond stocking and grow-out batching."
+  },
+  {
+    id: "video-drip-irrigated-mulch-walk",
+    title: "Drip-Irrigated Plastic Mulch Field Tour",
+    category: "Crop Development",
+    mediaType: "video",
+    duration: "0:27",
+    image: VID_MULCH_CROP_POSTER,
+    video: MULCH_CROP_WALK_VIDEO,
+    alt: "Field walkthrough along plastic-mulched crop rows fitted with dual drip irrigation lines",
+    caption: "Walkthrough of precision drip-irrigated vegetable beds fitted with reflective plastic mulch for moisture retention and weed suppression."
+  },
+  {
+    id: "video-freshwater-prawn-harvest",
+    title: "Freshwater Prawn & Shrimp Harvest Sort",
+    category: "Production Systems",
+    mediaType: "video",
+    duration: "0:27",
+    image: VID_PRAWN_HARVEST_POSTER,
+    video: PRAWN_HARVEST_VIDEO,
+    alt: "Field clip showing freshly harvested freshwater prawns being inspected in a harvest basin",
+    caption: "Freshwater prawn harvest inspection showcasing active catch quality and clean post-harvest sorting workflows."
+  },
+  {
+    id: "site-foundation-plate-compaction",
+    title: "Site Compaction & Civil Groundworks",
+    category: "Agricultural Projects",
+    mediaType: "image",
+    caption: "Mechanical plate compaction of red laterite sub-base ahead of concrete floor slab and agricultural facility expansion.",
+    image: SITE_COMPACTOR_IMG,
+    alt: "Construction crew operating a yellow plate compactor over laterite sub-base outside a farm block building"
+  },
+  {
+    id: "drip-irrigated-vegetable-ridges",
+    title: "Drip-Irrigated Vegetable Crop Beds",
+    category: "Crop Development",
+    mediaType: "image",
+    caption: "Structured raised vegetable rows wrapped in silver mulch film with dual drip emitters supporting efficient water and nutrient delivery.",
+    image: DRIP_MULCH_ROWS_IMG,
+    alt: "Plastic-mulched vegetable crop rows equipped with dual drip irrigation lines and palm trees in background"
+  },
+  {
+    id: "lush-leafy-vegetable-plots",
+    title: "Leafy Crop Cultivation & Water Tower",
+    category: "Crop Development",
+    mediaType: "image",
+    caption: "Expansive irrigated leafy vegetable plots backed by farm housing and elevated water storage infrastructure.",
+    image: LEAFY_CROP_FIELD_IMG,
+    alt: "Green leafy vegetable plots growing across irrigated beds in front of farm buildings and water tower"
+  },
+  {
+    id: "tilapia-juvenile-fingerlings",
+    title: "Graded Tilapia Fingerlings Batch",
+    category: "Production Systems",
+    mediaType: "image",
+    caption: "Uniform, healthy red tilapia fingerlings counted and prepared for pond stocking and commercial outgrower supply.",
+    image: TILAPIA_FINGERLINGS_IMG,
+    alt: "Pink perforated sorting basket filled with healthy tilapia fingerlings"
+  },
+  {
+    id: "fresh-harvested-fish-table",
+    title: "Harvested Fish Handling & Cleaning",
+    category: "Value Addition",
+    mediaType: "image",
+    caption: "Freshly landed table-size fish inspected and prepared for grading, cleaning, and regional cold-chain dispatch.",
+    image: HARVEST_FISH_TABLE_IMG,
+    alt: "Fresh harvested silvery fish displayed on a timber processing table"
+  },
+  {
+    id: "freshwater-prawn-catch-basin",
+    title: "Freshwater Prawn Harvest Yield",
+    category: "Production Systems",
+    mediaType: "image",
+    caption: "High-value freshwater prawn yield graded at harvest for wholesale buyers, processors, and hospitality supply.",
+    image: FRESHWATER_PRAWNS_IMG,
+    alt: "Black harvest basin packed with freshly caught freshwater prawns"
+  },
+  {
+    id: "specialty-aquatic-stock-holding",
+    title: "Specialty Aquatic Stock Holding Basin",
+    category: "Farm Operations",
+    mediaType: "image",
+    caption: "Controlled shallow holding tank setup used during monitored aquatic livestock inspection and transport staging.",
+    image: REPTILE_AQUA_1_IMG,
+    alt: "Young aquatic reptiles resting inside a shallow water holding tub"
+  },
+  {
+    id: "specialty-aquatic-transit-staging",
+    title: "Controlled Aquatic Stock Transfer",
+    category: "Farm Operations",
+    mediaType: "image",
+    caption: "Secure staging crate utilized for safe biological handling and coordinated transfer between farm enclosures.",
+    image: REPTILE_AQUA_2_IMG,
+    alt: "Aquatic reptiles grouped safely inside a padded transfer container"
+  },
+  {
     id: "concrete-aquaculture-facility",
     title: "Completed Aquaculture Tank Facility",
     category: "Agricultural Projects",
+    mediaType: "image",
     caption: "Covered indoor concrete rearing ponds designed for controlled water exchange and commercial fish production.",
     image: CONCRETE_FACILITY_IMG,
     alt: "Indoor commercial concrete aquaculture facility filled with water"
@@ -357,6 +496,7 @@ export const GALLERY_ITEMS = [
     id: "hatchery-masonry-build",
     title: "Indoor Hatchery Tank Masonry",
     category: "Agricultural Projects",
+    mediaType: "image",
     caption: "Reinforced concrete block masonry walls constructed for compartmentalized indoor hatchery and fingerling tanks.",
     image: HATCHERY_MASONRY_IMG,
     alt: "Reinforced concrete block masonry hatchery tanks under construction"
@@ -365,6 +505,7 @@ export const GALLERY_ITEMS = [
     id: "earthen-pond-excavation",
     title: "Commercial Earthen Pond Excavation",
     category: "Agricultural Projects",
+    mediaType: "image",
     caption: "Engineered excavation and sloping of multi-bay earthen pond infrastructure prior to water impoundment and stocking.",
     image: POND_EXCAVATION_IMG,
     alt: "Excavated commercial laterite earthen pond basin under development"
@@ -373,6 +514,7 @@ export const GALLERY_ITEMS = [
     id: "twin-earthen-aquaculture-ponds",
     title: "Twin Commercial Earthen Ponds",
     category: "Production Systems",
+    mediaType: "image",
     caption: "Impounded twin earthen fish ponds engineered for phased grow-out cycles, water retention, and commercial harvest management.",
     image: TWIN_PONDS_IMG,
     alt: "Twin rectangular earthen aquaculture ponds filled with water"
@@ -381,6 +523,7 @@ export const GALLERY_ITEMS = [
     id: "integrated-farm-compound",
     title: "Integrated Aquaculture & Livestock Compound",
     category: "Production Systems",
+    mediaType: "image",
     caption: "Integrated farm site uniting concrete rearing tanks, earthen holding water, and ventilated poultry/livestock housing sheds.",
     image: INTEGRATED_FARM_IMG,
     alt: "Integrated farm compound with concrete aquaculture tanks, earthen pond, and poultry sheds"
@@ -389,6 +532,7 @@ export const GALLERY_ITEMS = [
     id: "catfish-broodstock-inspection",
     title: "Catfish Broodstock & Harvest Handling",
     category: "Farm Operations",
+    mediaType: "image",
     caption: "Hands-on farm inspection and sorting of mature golden catfish stock for broodstock management and market harvest.",
     image: CATFISH_HANDLER_IMG,
     imageClass: "cva-img-head",
@@ -398,6 +542,7 @@ export const GALLERY_ITEMS = [
     id: "goat-ruminant-unit",
     title: "Small Ruminant & Goat Livestock Unit",
     category: "Livestock Operations",
+    mediaType: "image",
     caption: "Structured pen feeding and fresh forage management supporting healthy herd nutrition and small-ruminant production.",
     image: GOAT_LIVESTOCK_IMG,
     alt: "Healthy goats feeding on fresh green forage inside a farm livestock pen"
@@ -406,6 +551,7 @@ export const GALLERY_ITEMS = [
     id: "cattle-husbandry-unit",
     title: "Cattle Husbandry & Pasture Management",
     category: "Livestock Operations",
+    mediaType: "image",
     caption: "Managed cattle feeding routines designed to stabilize herd conditioning and integrate livestock nutrition with farm by-products.",
     image: CATTLE_PEN_IMG,
     alt: "White Zebu cattle feeding inside a clean managed livestock enclosure"
@@ -414,6 +560,7 @@ export const GALLERY_ITEMS = [
     id: "maize-row-cultivation",
     title: "Commercial Maize Crop Rows",
     category: "Crop Development",
+    mediaType: "image",
     caption: "Vegetative-stage maize cultivation plots organized along clear access rows for weeding, nutrition, and yield monitoring.",
     image: MAIZE_PLOTS_IMG,
     alt: "Healthy tall green maize rows cultivated along a farm access path"
@@ -422,6 +569,7 @@ export const GALLERY_ITEMS = [
     id: "plantain-plantation-grove",
     title: "Established Plantain Plantation Block",
     category: "Crop Development",
+    mediaType: "image",
     caption: "Managed perennial plantain stools integrated within CVA crop development plots for steady seasonal bunch harvests.",
     image: PLANTAIN_FARM_IMG,
     alt: "Lush green plantain trees growing in a structured plantation block"
@@ -430,6 +578,7 @@ export const GALLERY_ITEMS = [
     id: "prepared-crop-beds-water-tower",
     title: "Prepared Crop Beds & Water Infrastructure",
     category: "Crop Development",
+    mediaType: "image",
     caption: "Cleared and mulched vegetable plots paired with overhead borehole water storage for reliable year-round irrigation.",
     image: CROP_BEDS_IMG,
     alt: "Prepared mulched crop cultivation beds with an overhead farm water tower"
@@ -438,6 +587,7 @@ export const GALLERY_ITEMS = [
     id: "pineapple-sucker-logistics",
     title: "Planting Material & Agro-Logistics",
     category: "Market Access",
+    mediaType: "image",
     caption: "Bulk mobilization and road dispatch of graded pineapple planting suckers across outgrower and commercial farm sites.",
     image: PINEAPPLE_LOGISTICS_IMG,
     alt: "Truck loaded with green pineapple planting suckers for regional agricultural distribution"
@@ -565,3 +715,199 @@ export const EDITORIAL_INSIGHTS = [
     ]
   }
 ];
+
+export const ACADEMY_TRACKS = [
+  {
+    id: "track-aquaculture-hatchery",
+    number: "01",
+    filterGroup: "Aquaculture",
+    shortTitle: "Aquaculture & Hatchery",
+    title: "Commercial Aquaculture & Hatchery Operations",
+    focusLabel: "Fisheries & Hatchery Management",
+    formatNote: "Field & Pond Demonstrations",
+    summary:
+      "Practical operational training covering concrete tank and earthen pond workflows—from water-quality stewardship and juvenile grading to broodstock care and harvest sorting.",
+    image: CONCRETE_FACILITY_IMG,
+    alt: "Indoor commercial concrete aquaculture tank facility operated with structured water management",
+    modules: [
+      "Pond preparation & stocking density",
+      "Water exchange & quality routines",
+      "Feeding schedules & FCR tracking",
+      "Tilapia & catfish fingerling grading"
+    ]
+  },
+  {
+    id: "track-crop-drip-systems",
+    number: "02",
+    filterGroup: "CropsLivestock",
+    shortTitle: "Crop & Irrigation Systems",
+    title: "Drip-Irrigated Crop Cultivation & Nursery Management",
+    focusLabel: "Modern Agronomy & Field Practice",
+    formatNote: "On-Plot Workshops",
+    summary:
+      "Hands-on crop planning focused on seedling survival, plastic-mulched raised beds, drip irrigation scheduling, and weed suppression for high-turnover commercial vegetables and perennials.",
+    image: DRIP_MULCH_ROWS_IMG,
+    alt: "Plastic-mulched vegetable crop rows fitted with dual drip irrigation lines",
+    modules: [
+      "Seednut & perennial nursery selection",
+      "Raised bed prep & plastic mulching",
+      "Drip irrigation & moisture scheduling",
+      "Crop nutrition & field record logs"
+    ]
+  },
+  {
+    id: "track-livestock-integrated",
+    number: "03",
+    filterGroup: "CropsLivestock",
+    shortTitle: "Livestock & Mixed Farms",
+    title: "Livestock Husbandry & Integrated Farm Operations",
+    focusLabel: "Ruminant & Mixed Production",
+    formatNote: "Pen & Compound Sessions",
+    summary:
+      "Managing small ruminants, cattle conditioning, and farm sheds alongside crop residues and pond systems to stabilize feed costs and strengthen biosecurity across mixed farms.",
+    image: GOAT_LIVESTOCK_IMG,
+    alt: "Healthy goats feeding on fresh green forage inside a managed farm pen",
+    modules: [
+      "Forage sourcing & ration consistency",
+      "Pen hygiene & biosecurity checklists",
+      "Multi-unit farm waste integration",
+      "Daily herd observation routines"
+    ]
+  },
+  {
+    id: "track-value-addition-market",
+    number: "04",
+    filterGroup: "Enterprise",
+    shortTitle: "Value Addition & Packaging",
+    title: "Post-Harvest Handling, Grading & Market Packaging",
+    focusLabel: "Post-Harvest Quality & Off-Take",
+    formatNote: "Processing Workshops",
+    summary:
+      "Training operators to preserve harvest quality after the farm gate through hygienic cleaning, consistent grading, branded retail packaging, and buyer-ready dispatch logistics.",
+    image: PACKAGED_PRODUCE_IMG,
+    alt: "Fresh green produce graded and packed under the CVA Farms quality label",
+    modules: [
+      "Hygienic post-harvest handling",
+      "Size & quality grading protocols",
+      "Commercial packaging planning",
+      "Aggregation & dispatch readiness"
+    ]
+  },
+  {
+    id: "track-enterprise-management",
+    number: "05",
+    filterGroup: "Enterprise",
+    shortTitle: "Agribusiness Management",
+    title: "Farm Budgeting, Cost Control & Enterprise Discipline",
+    focusLabel: "Commercial Management",
+    formatNote: "Executive & Team Briefings",
+    summary:
+      "Equips farm owners, managers, and project supervisors to treat agriculture as a structured enterprise—aligning production cycles with input budgets, cash-flow tracking, and staff accountability.",
+    image: CATFISH_HANDLER_IMG,
+    imageClass: "cva-img-head",
+    alt: "CVA specialist inspecting mature catfish stock during commercial harvest operations",
+    modules: [
+      "Production costing & unit economics",
+      "Daily input & harvest record-keeping",
+      "Workforce roles & supervisor SOPs",
+      "Market pricing & expansion planning"
+    ]
+  }
+];
+
+export const ACADEMY_FORMATS = [
+  {
+    number: "01",
+    title: "On-Farm Practical Immersions",
+    description:
+      "Structured field walkthroughs across active ponds, crop beds, and handling areas focused on real-time operational observation and technique."
+  },
+  {
+    number: "02",
+    title: "Corporate & Institutional Workforce Cohorts",
+    description:
+      "Tailored multi-day programmes built for partner organizations, cooperative groups, and public-private agricultural initiatives across Nigeria."
+  },
+  {
+    number: "03",
+    title: "Farm Team Onboarding & SOP Rollout",
+    description:
+      "Focused readiness sessions conducted for project promoters launching new aquaculture or crop sites so managers start with repeatable checklists."
+  }
+];
+
+export const ACADEMY_AUDIENCES = [
+  {
+    title: "Agricultural Promoters & Investors",
+    description:
+      "Project sponsors seeking practical operational grounding to evaluate farm managers, budgets, and production milestones objectively."
+  },
+  {
+    title: "Farm Supervisors & Operations Technicians",
+    description:
+      "On-site leads managing daily feeding schedules, water quality, irrigation systems, and harvest preparation."
+  },
+  {
+    title: "Emerging Entrepreneurs & Agribusiness Founders",
+    description:
+      "Operators transitioning from informal production toward commercially disciplined aquaculture, crop, or value-addition ventures."
+  },
+  {
+    title: "Cooperatives, Outgrowers & Institutional Teams",
+    description:
+      "Group production networks aligning planting standards, input usage, and post-harvest grading for reliable institutional off-take."
+  }
+];
+
+export const ACADEMY_MEDIA = [
+  {
+    id: "academy-workshop-briefing",
+    mediaType: "video",
+    category: "Workshop Briefing",
+    duration: "0:13",
+    title: "Technical Cohort Orientation & Safety Readiness",
+    caption:
+      "Lead instructor briefing trainees in protective coveralls and gumboots on production discipline, business commitment, and equipment handling.",
+    image: ACADEMY_WORKSHOP_POSTER,
+    imageClass: "cva-img-upper",
+    video: ACADEMY_WORKSHOP_VIDEO,
+    alt: "Agribusiness instructor addressing uniformed trainees during an indoor practical workshop session"
+  },
+  {
+    id: "academy-aquaculture-cohort-demo",
+    mediaType: "image",
+    category: "Field Demonstration",
+    title: "Port Harcourt Aquaculture Tank Demonstration",
+    caption:
+      "Trainees gathered around an operational fish-rearing containment unit for hands-on stocking, plumbing, and water management instruction.",
+    image: ACADEMY_COHORT_DEMO_IMG,
+    imageClass: "cva-img-upper",
+    alt: "Large cohort of agribusiness trainees observing an aquaculture demonstration tank in Port Harcourt"
+  },
+  {
+    id: "academy-enterprise-seminar",
+    mediaType: "video",
+    category: "Executive Briefing",
+    duration: "0:08",
+    title: "Multi-State Farm Operations & Production Strategy Seminar",
+    caption:
+      "Indoor agribusiness seminar reviewing active commercial farm operations across Delta and Rivers States alongside financial and production planning sheets.",
+    image: ACADEMY_SEMINAR_POSTER,
+    imageClass: "cva-img-upper",
+    video: ACADEMY_SEMINAR_VIDEO,
+    alt: "Agribusiness speaker presenting farm performance and multi-state operational strategy to seated trainees"
+  },
+  {
+    id: "academy-nde-partner-team",
+    mediaType: "image",
+    category: "Institutional Collaboration",
+    title: "Facilitators & Institutional Programme Partners",
+    caption:
+      "CVA Academy training leadership with Rivers State NDE REP coordinators following participant field sessions in Port Harcourt.",
+    image: ACADEMY_TEAM_COHORT_IMG,
+    imageClass: "cva-img-head",
+    alt: "CVA Academy facilitator standing alongside Rivers State NDE REP partner coordinators on site"
+  }
+];
+
+

@@ -96,6 +96,14 @@ function Navbar() {
           >
             Services
           </Link>
+          <Link
+            to="/academy"
+            className={`cva-nav-link ${
+              location.pathname === "/academy" ? "is-active" : ""
+            }`}
+          >
+            Academy
+          </Link>
           <a
             href="/#gallery"
             onClick={handleGalleryClick}
@@ -148,6 +156,9 @@ function Navbar() {
             </Link>
             <Link to="/services" className="cva-mobile-link">
               Services
+            </Link>
+            <Link to="/academy" className="cva-mobile-link">
+              Academy
             </Link>
             <a
               href="/#gallery"

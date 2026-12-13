@@ -13,6 +13,7 @@ import "./App.css";
 const Home = lazy(() => import("./pages/Home"));
 const About = lazy(() => import("./pages/About"));
 const Services = lazy(() => import("./pages/Services"));
+const Academy = lazy(() => import("./pages/Academy"));
 const NewsPage = lazy(() => import("./pages/NewsPage"));
 const NewsDetail = lazy(() => import("./pages/NewsDetail"));
 const Contact = lazy(() => import("./pages/Contact"));
@@ -48,6 +49,7 @@ function App() {
               <Route path="/" element={<Home />} />
               <Route path="/about" element={<About />} />
               <Route path="/services" element={<Services />} />
+              <Route path="/academy" element={<Academy />} />
               <Route path="/news" element={<NewsPage />} />
               <Route path="/news/:slug" element={<NewsDetail />} />
               <Route path="/contact" element={<Contact />} />
@@ -75,7 +77,7 @@ function App() {
               />
               <Route
                 path="/capacitydevelopment"
-                element={<Navigate to="/services#business-advisory" replace />}
+                element={<Navigate to="/academy" replace />}
               />
               <Route path="/blog" element={<Navigate to="/news" replace />} />
 

@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { useLocation } from "react-router-dom";
 import axios from "axios";
 import { FiArrowUpRight, FiCheckCircle, FiAlertCircle } from "react-icons/fi";
 import API_BASE_URL from "../api/config";
@@ -6,10 +7,7 @@ import { COMPANY_INFO } from "../data/cvaData";
 import "./Contact.css";
 
 function Contact() {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, []);
-
+  const location = useLocation();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -19,6 +17,18 @@ function Contact() {
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState("");
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    const params = new URLSearchParams(location.search);
+    const presetSubject = params.get("subject");
+    if (presetSubject) {
+      setFormData((prev) => ({
+        ...prev,
+        subject: presetSubject
+      }));
+    }
+  }, [location.search]);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -203,6 +213,9 @@ function Contact() {
                     </option>
                     <option value="Business Advisory & Enterprise Support">
                       Business Advisory &amp; Enterprise Support
+                    </option>
+                    <option value="CVA Academy Training & Programmes">
+                      CVA Academy Training &amp; Programmes
                     </option>
                     <option value="Partnership & General Enquiry">
                       Partnership &amp; General Enquiry

@@ -1,0 +1,521 @@
+.cva-academy-header-actions {
+  margin-top: 28px;
+}
+
+.cva-academy-jump-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.cva-academy-jump-link {
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-inverse-muted);
+  white-space: nowrap;
+  padding-block: 4px;
+  border-bottom: 1px solid transparent;
+  transition: color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.cva-academy-jump-link:hover {
+  color: #ffffff;
+  border-bottom-color: rgba(255, 255, 255, 0.55);
+}
+
+/* Overview Split */
+.cva-academy-overview-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.cva-academy-overview-text h2 {
+  margin-bottom: 20px;
+}
+
+.cva-academy-overview-text p {
+  font-size: 1.03125rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  margin-bottom: 18px;
+  max-width: 58ch;
+}
+
+.cva-academy-overview-text .btn-secondary-cva {
+  margin-top: 8px;
+}
+
+.cva-academy-overview-media {
+  border-radius: var(--radius-lg);
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--border-subtle);
+}
+
+.cva-academy-overview-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Curriculum Section */
+.cva-academy-tracks-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.cva-academy-tracks-lead {
+  max-width: 52ch;
+}
+
+.cva-academy-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 36px;
+}
+
+.cva-academy-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.cva-academy-filter-btn:hover {
+  border-color: var(--accent-secondary);
+  color: var(--text-primary);
+}
+
+.cva-academy-filter-btn.is-active {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: var(--text-inverse);
+}
+
+.cva-academy-track-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.cva-academy-track-row {
+  scroll-margin-top: 90px;
+  display: grid;
+  grid-template-columns: 0.82fr 1.18fr;
+  gap: 40px;
+  align-items: center;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+}
+
+.cva-academy-track-media {
+  border-radius: var(--radius-md);
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--border-subtle);
+}
+
+.cva-academy-track-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cva-academy-track-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.cva-academy-track-num {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--accent-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.cva-academy-track-title {
+  font-size: clamp(1.375rem, 2.2vw, 1.75rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+  text-wrap: balance;
+}
+
+.cva-academy-track-summary {
+  font-size: 0.9875rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+  max-width: 60ch;
+}
+
+.cva-academy-modules {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+  margin-bottom: 22px;
+}
+
+.cva-academy-modules li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 0.9125rem;
+  color: var(--text-primary);
+}
+
+.cva-academy-modules li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 1.5px;
+  background-color: var(--accent-secondary);
+}
+
+/* Delivery Formats & Audiences */
+.cva-academy-split-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 56px;
+}
+
+.cva-academy-col-lead {
+  margin-bottom: 28px;
+}
+
+.cva-academy-numbered-list,
+.cva-academy-audience-list {
+  border-top: 1px solid var(--border-strong);
+}
+
+.cva-academy-numbered-item {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 18px;
+  padding-block: 22px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.cva-academy-item-num {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent-secondary);
+  font-variant-numeric: tabular-nums;
+  padding-top: 2px;
+}
+
+.cva-academy-numbered-item h3,
+.cva-academy-audience-item h3 {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.cva-academy-numbered-item p,
+.cva-academy-audience-item p {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.cva-academy-audience-item {
+  padding-block: 20px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.cva-academy-cta-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.cva-academy-track-row-tinted {
+  background-color: var(--bg-canvas);
+}
+
+/* Cohorts & Training Media Showcase */
+.cva-academy-media-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.cva-academy-media-card {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  padding: 0;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.cva-academy-media-card:hover {
+  border-color: var(--accent-secondary);
+  transform: translateY(-2px);
+}
+
+.cva-academy-media-thumb {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  position: relative;
+}
+
+.cva-academy-media-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cva-academy-media-card:hover .cva-academy-media-thumb img {
+  transform: scale(1.03);
+}
+
+.cva-academy-video-tag {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+  background-color: rgba(15, 43, 29, 0.88);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.cva-academy-zoom-hint {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: rgba(15, 43, 29, 0.8);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.cva-academy-media-card:hover .cva-academy-zoom-hint,
+.cva-academy-media-card:focus-visible .cva-academy-zoom-hint {
+  opacity: 1;
+}
+
+.cva-academy-media-body {
+  padding: 20px;
+}
+
+.cva-academy-media-cat {
+  display: block;
+  font-size: 0.78125rem;
+  font-weight: 600;
+  color: var(--accent-secondary);
+  margin-bottom: 6px;
+}
+
+.cva-academy-media-title {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.cva-academy-media-caption {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+/* Academy Lightbox */
+.cva-academy-lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background-color: rgba(10, 22, 16, 0.88);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.cva-academy-lightbox-dialog {
+  width: 100%;
+  max-width: 920px;
+  background-color: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-modal);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.cva-academy-lightbox-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.cva-academy-lightbox-counter {
+  font-family: var(--font-display);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.cva-academy-lightbox-close {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.125rem;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.cva-academy-lightbox-close:hover {
+  background-color: var(--accent-primary);
+  color: var(--text-inverse);
+}
+
+.cva-academy-lightbox-media {
+  background-color: #0b1912;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: 68vh;
+}
+
+.cva-academy-lightbox-media img,
+.cva-academy-lightbox-video {
+  max-width: 100%;
+  max-height: 68vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.cva-academy-lightbox-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 20px;
+}
+
+.cva-academy-lightbox-title {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.cva-academy-lightbox-caption {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.cva-academy-lightbox-nav {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.cva-academy-lightbox-nav-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.cva-academy-lightbox-nav-btn:hover {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: var(--text-inverse);
+}
+
+@media (max-width: 960px) {
+  .cva-academy-overview-grid,
+  .cva-academy-track-row,
+  .cva-academy-split-columns,
+  .cva-academy-media-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .cva-academy-track-row {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cva-academy-modules {
+    grid-template-columns: 1fr;
+  }
+
+  .cva-academy-lightbox-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+

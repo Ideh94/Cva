@@ -86,6 +86,9 @@ function Footer() {
                 <Link to="/services">Services</Link>
               </li>
               <li>
+                <Link to="/academy">Academy</Link>
+              </li>
+              <li>
                 <a href="/#gallery" onClick={handleGalleryClick}>
                   Gallery
                 </a>

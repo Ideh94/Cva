@@ -50,7 +50,7 @@
 .cva-nav-desktop {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: clamp(16px, 2vw, 26px);
 }
 
 .cva-nav-link {
