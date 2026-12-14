@@ -168,17 +168,7 @@ function Footer() {
             &copy; {new Date().getFullYear()} {COMPANY_INFO.name} ·{" "}
             {COMPANY_INFO.operatingCompany} ({COMPANY_INFO.rcNumber}). All rights reserved.
           </p>
-          <p className="cva-footer-credit">
-            Designed by{" "}
-            <a
-              href="https://topfirstdigital.online"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="cva-footer-credit-link"
-            >
-              Topfirst Digital
-            </a>
-          </p>
+         
         </div>
       </div>
     </footer>
